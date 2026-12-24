@@ -29,7 +29,7 @@ class ScheduleV1:
         self._codes = set()
         
         for item in self._items:
-            self.codes.add(item[1])
+            self._codes.add(item[1])
 
     def add(self, code, time_text):
         """Thêm lịch hẹn; trả vị trí (đếm từ 1) của lịch hẹn trong lịch đã xếp."""
