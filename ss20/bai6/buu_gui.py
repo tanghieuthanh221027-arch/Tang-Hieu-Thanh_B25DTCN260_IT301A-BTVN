@@ -15,7 +15,7 @@ def check_code(text):
     """Số hiệu dạng EE + 9 chữ số + VN (không phân biệt hoa thường); trả chuỗi viết hoa."""
     code = text.strip().upper()
 
-    if len(code) != 13 or code[2:11].isdigit() or code.startswith("EE") or code.endswith("VN"):
+    if len(code) != 13 or not code[2:11].isdigit() or not code.startswith("EE") or not code.endswith("VN"):
         raise ValueError("Lỗi: Số hiệu phải có dạng EE, 9 chữ số, VN")
     
     return code      
